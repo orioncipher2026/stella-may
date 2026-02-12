@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stella May | Kitchen & Home Favorites</title>
+    <meta name="description" content="Discover the best kitchen organization, air fryers, instant pot recipes, and meal prep essentials. Curated by Stella May.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --cream: #FFF8F0;
+            --sage: #B4C7AB;
+            --blush: #E8C4C4;
+            --text-dark: #2D3436;
+            --text-light: #636E72;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--cream);
+            color: var(--text-dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, var(--sage) 0%, var(--blush) 100%);
+            border-radius: 0 0 30px 30px;
+            margin-bottom: 30px;
+        }
+        
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: white;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .tagline {
+            color: white;
+            font-size: 1rem;
+            margin-top: 10px;
+            opacity: 0.9;
+        }
+        
+        /* Section Headers */
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            text-align: center;
+            margin: 30px 0 20px;
+            color: var(--text-dark);
+        }
+        
+        .section-title span {
+            background: linear-gradient(135deg, var(--sage) 0%, var(--blush) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        /* Product Cards */
+        .product-grid {
+            display: grid;
+            gap: 20px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+        }
+        
+        .product-card h3 {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+        
+        .product-card p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+        
+        .product-card .price {
+            font-weight: 700;
+            color: var(--sage);
+            font-size: 1rem;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--sage) 0%, var(--blush) 100%);
+            color: white;
+            padding: 12px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: opacity 0.3s ease;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            opacity: 0.9;
+        }
+        
+        /* Category Pills */
+        .category-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            margin-bottom: 25px;
+        }
+        
+        .pill {
+            background: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            color: var(--text-dark);
+            text-decoration: none;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .pill:hover {
+            background: var(--sage);
+            color: white;
+        }
+        
+        .pill.active {
+            background: var(--sage);
+            color: white;
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+            font-size: 0.8rem;
+        }
+        
+        footer a {
+            color: var(--sage);
+        }
+        
+        /* Social Icons */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .social-links a {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            transition: color 0.3s ease;
+        }
+        
+        .social-links a:hover {
+            color: var(--sage);
+        }
+        
+        /* Emoji icons since we're keeping it simple */
+        .emoji-icon {
+            font-size: 2rem;
+            display: block;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Stella May</div>
+        <p class="tagline">Kitchen & Home Favorites ✨</p>
+    </header>
+    
+    <div class="container">
+        <!-- Category Navigation -->
+        <div class="category-pills">
+            <a href="#organization" class="pill active">🏠 Organization</a>
+            <a href="#airfryer" class="pill">🍗 Air Fryer</a>
+            <a href="#instantpot" class="pill">🍲 Instant Pot</a>
+            <a href="#mealprep" class="pill">🥗 Meal Prep</a>
+        </div>
+        
+        <!-- Kitchen Organization Section -->
+        <h2 class="section-title" id="organization"><span>Kitchen Organization</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="emoji-icon">📦</span>
+                <h3>Clear Pantry Containers Set</h3>
+                <p>Airtight storage containers that make your pantry look Pinterest-perfect. BPA-free with labels included!</p>
+                <div class="price">$35-45</div>
+                <a href="https://www.amazon.com/s?k=pantry+storage+containers&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+            
+            <div class="product-card">
+                <span class="emoji-icon">🏷️</span>
+                <h3>Label Maker</h3>
+                <p>The secret to staying organized! Create beautiful labels for everything in your kitchen.</p>
+                <div class="price">$25-40</div>
+                <a href="https://www.amazon.com/s?k=label+maker+kitchen&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+            
+            <div class="product-card">
+                <span class="emoji-icon">🔄</span>
+                <h3>Lazy Susan Turntables</h3>
+                <p>No more digging through cabinets! Spin to find what you need instantly.</p>
+                <div class="price">$15-25</div>
+                <a href="https://www.amazon.com/s?k=lazy+susan+turntable+kitchen&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+        </div>
+        
+        <!-- Air Fryer Section -->
+        <h2 class="section-title" id="airfryer"><span>Air Fryer Must-Haves</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="emoji-icon">🔥</span>
+                <h3>Ninja Air Fryer</h3>
+                <p>The #1 best-selling air fryer! Crispy food with 75% less fat. Your family will love it.</p>
+                <div class="price">$100-150</div>
+                <a href="https://www.amazon.com/s?k=ninja+air+fryer&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+            
+            <div class="product-card">
+                <span class="emoji-icon">✨</span>
+                <h3>Air Fryer Accessories Kit</h3>
+                <p>Liners, racks, and everything you need to make the most of your air fryer.</p>
+                <div class="price">$20-30</div>
+                <a href="https://www.amazon.com/s?k=air+fryer+accessories&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+        </div>
+        
+        <!-- Instant Pot Section -->
+        <h2 class="section-title" id="instantpot"><span>Instant Pot Essentials</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="emoji-icon">🍲</span>
+                <h3>Instant Pot Duo</h3>
+                <p>7-in-1 pressure cooker that does it all! 30-minute dinners that taste like you cooked all day.</p>
+                <div class="price">$70-130</div>
+                <a href="https://www.amazon.com/s?k=instant+pot+duo&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+            
+            <div class="product-card">
+                <span class="emoji-icon">🧤</span>
+                <h3>Silicone Mitts & Accessories</h3>
+                <p>Protect your hands and get the most from your Instant Pot with these must-have accessories.</p>
+                <div class="price">$15-25</div>
+                <a href="https://www.amazon.com/s?k=instant+pot+accessories&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+        </div>
+        
+        <!-- Meal Prep Section -->
+        <h2 class="section-title" id="mealprep"><span>Meal Prep Favorites</span></h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <span class="emoji-icon">🥡</span>
+                <h3>Glass Meal Prep Containers</h3>
+                <p>Microwave, freezer & dishwasher safe. No more plastic taste! Set of 10 with lids.</p>
+                <div class="price">$25-35</div>
+                <a href="https://www.amazon.com/s?k=glass+meal+prep+containers&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+            
+            <div class="product-card">
+                <span class="emoji-icon">🌬️</span>
+                <h3>Vacuum Sealer</h3>
+                <p>Keep food fresh 5x longer! Perfect for batch cooking and meal prep warriors.</p>
+                <div class="price">$40-80</div>
+                <a href="https://www.amazon.com/s?k=vacuum+sealer+food&tag=stellamay20-20" class="btn" target="_blank" rel="nofollow">Shop Now →</a>
+            </div>
+        </div>
+        
+        <!-- Social / Pinterest Link -->
+        <div class="social-links">
+            <a href="https://pinterest.com/stellamayshop" target="_blank" title="Follow on Pinterest">📌</a>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 Stella May | Kitchen & Home Favorites</p>
+        <p style="margin-top: 10px; font-size: 0.7rem;">
+            As an Amazon Associate, I earn from qualifying purchases.<br>
+            <a href="https://pinterest.com/stellamayshop">Follow us on Pinterest</a> for more tips!
+        </p>
+    </footer>
+</body>
+</html>
